@@ -34,15 +34,15 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
-| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
+| Servlet API              | javax.servlet.http.HttpServletResponse    | not yet |
+| .Net System.Web          | System.Web.HttpResponse                   | not yet |
 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| XXXX         | XXXX             | not yet defined|         
+| XXXX                     | XXXX                                      | not yet defined|         
 
  
 
