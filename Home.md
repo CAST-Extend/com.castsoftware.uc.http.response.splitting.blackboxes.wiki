@@ -19,11 +19,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional `sendCredential methods` from several frameworks not covered by the standard configuration. The extension defines these methods as target for **CWE-798: Use of hard-coded credentials**.
+This extension provides a blackbox file defining additional `header manipulation methods` from several frameworks not covered by the standard configuration. The extension defines these methods as target for `[cast#lib]Network.redirect`.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses Servlet API or HTTP client to add or reset HTTP Reponse header, other libraries having similar methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting DOM vulnerabilities**.
+When your JEE application uses Servlet API or HTTP client to add or reset HTTP Reponse header, or other libraries having similar methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting DOM vulnerabilities**.
 
 How can one notice such a configuration is required ?
 When a `header manipulation method` is listed in the SecurityAnalyzer.log after the message :    
@@ -32,9 +32,12 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
-| Library name             | class package name                        | promoted in AIP since V. |
+| Library name             | interface/class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Servlet API              | javax.servlet.http.HttpServletResponse    | not yet |
+| Servlet API              | javax.servlet.http.HttpServletResponseWrapper| not yet |
+| Apache HttpClient        | org.apache.http.HttpMessage               | not yet |
+| Apache HttpClient        | org.apache.http.HttpRequest               | not yet |
 | .Net System.Web          | System.Web.HttpResponse                   | not yet |
 
 
@@ -42,7 +45,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| XXXX                     | XXXX                                      | not yet defined|         
+| Spring                   | wrappers of Http clients                  | not yet defined|         
 
  
 
@@ -123,10 +126,10 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication
-*  Define 6 target methods for 2 classes
+*  Define 6 target methods for 2 classes of Servlet API and Apache Http Client
 
 ## Version 2.2.0 Release Notes
-* Added dddd
+* Added x target methods for Y classes of Servlet API and Apache Http Client
 
 ## Version 2.3.0 Release Notes
 * placeholder
