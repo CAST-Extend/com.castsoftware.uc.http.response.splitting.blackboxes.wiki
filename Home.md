@@ -129,7 +129,8 @@ none
 *  Define 6 target methods for 2 classes of Servlet API and Apache Http Client
 
 ## Version 2.2.0 Release Notes
-* Added x target methods for Y classes of Servlet API and Apache Http Client
+* Added more methods and classes for Apache Http Client
+* Added 2 methods for System.Web.HttpResponse (.NET)
 
 ## Version 2.3.0 Release Notes
 * placeholder
