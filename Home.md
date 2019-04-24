@@ -36,8 +36,9 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Servlet API              | javax.servlet.http.HttpServletResponse    | not yet |
 | Servlet API              | javax.servlet.http.HttpServletResponseWrapper| not yet |
-| Apache HttpClient        | org.apache.http.HttpMessage               | not yet |
-| Apache HttpClient        | org.apache.http.HttpRequest               | not yet |
+| Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing) | not yet |
+| Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing) | not yet |
+| Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
 | .Net System.Web          | System.Web.HttpResponse                   | not yet |
 
 
@@ -131,11 +132,13 @@ none
 ## Version 2.2.0 Release Notes
 * Added more methods and classes for Apache Http Client
 * Added 2 methods for System.Web.HttpResponse (.NET)
+* TESTS in progress onsite @ acme.mx
 
 ## Version 2.3.0 Release Notes
+* Added more classes implementing the various Apache HttpClient interfaces
+* TESTS TOBE onsite @ acme.mx
+
+## Version 2.4.0 Release Notes
 * placeholder
-
-
-
 
 
