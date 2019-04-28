@@ -47,8 +47,11 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Spring                   | wrappers of Http clients                  | not yet defined|         
-
- 
+| OkHttp                   | com.squareup.okhttp.XXXXXXXX             | not yet defined|   
+| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX             | not yet defined| 
+| Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod            | not yet defined| 
+| Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX     | not yet defined| 
+| Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                | not yet defined| 
 
 and more to come as soon as reported by observation in the field and systematic researches
 
