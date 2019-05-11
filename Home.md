@@ -32,28 +32,29 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
-| Library name             | interface/class package name                        | promoted in AIP since V. |
-| -------------------------|:----------------------------------------- |:----------------------- |
-| Servlet API              | javax.servlet.http.HttpServletResponse    | not yet |
-| Servlet API              | javax.servlet.http.HttpServletResponseWrapper| not yet |
-| Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing) | not yet |
-| Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing) | not yet |
+| Library name             | interface/class package name                                       |promoted in AIP since V.|
+| -------------------------|:------------------------------------------------------------------ |:---------------------- |
+| Servlet API              | javax.servlet.http.HttpServletResponse                              | not yet |
+| Servlet API              | javax.servlet.http.HttpServletResponseWrapper                       | not yet |
+| Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing)              | not yet |
+| Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
-| .Net System.Web          | System.Web.HttpResponse                   | not yet |
+| .Net System.Web          | System.Web.HttpResponse                                             | not yet |
 
 
 **Upside** (not yet implemented)
 
-| Library name             | class package name                        | status                  |
-| -------------------------|:----------------------------------------- |:----------------------- |
-| Spring                   | wrappers of Http clients                  | not yet defined|         
-| OkHttp                   | com.squareup.okhttp.XXXXXXXX             | not yet defined|   
-| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX             | not yet defined| 
-| Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod            | not yet defined| 
-| Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX     | not yet defined| 
-| Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                | not yet defined| 
+| Library name             | class package name                                               | status   |
+| -------------------------|:---------------------------------------------------------------- |:-------- |
+| Spring                   | wrappers of Http clients                                         | not yet defined|         
+| OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
+| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX                                    | not yet defined| 
+| Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                  | not yet defined| 
+| Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
+| Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                      | not yet defined| 
+| Servlet 4.0              | Interface javax.servlet.http.PushBuilder                         | not yet defined| 
 
-and more to come as soon as reported by observation in the field and systematic researches
+and more to come as soon as reported by observation in the field as well as systematic researches
 
 
 <a name="AIPcompatibility"></a>
