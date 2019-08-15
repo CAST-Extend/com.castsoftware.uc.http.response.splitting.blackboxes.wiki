@@ -54,6 +54,9 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                      | not yet defined| 
 | Servlet 4.0              | Interface javax.servlet.http.PushBuilder                         | not yet defined| 
 | Google HTTP Client Library   | Class com.google.api.client.http.HttpHeaders                 | not yet defined| 
+| JavaMail API             | Class javax.mail.internet.MimeMessage, method setSubject         | not yet defined| 
+
+
 
 
 and more to come as soon as reported by observation in the field as well as systematic researches
