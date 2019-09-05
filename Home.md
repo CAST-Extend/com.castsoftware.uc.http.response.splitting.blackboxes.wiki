@@ -40,6 +40,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
 | .Net System.Web          | System.Web.HttpResponse                                             | not yet |
+| Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                     | not yet | 
 
 
 **Upside** (not yet implemented)
@@ -49,7 +50,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Spring                   | wrappers of Http clients                                         | not yet defined|         
 | OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
 | OkHttp v3                | com.squareup.okhttp3.XXXXXXXX                                    | not yet defined| 
-| Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                  | not yet defined| 
+| Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
 | Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
 | Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                      | not yet defined| 
 | Servlet 4.0              | Interface javax.servlet.http.PushBuilder                         | not yet defined| 
@@ -148,6 +149,7 @@ none
 * TESTS TOBE onsite @ acme.mx
 
 ## Version 2.4.0 Release Notes
-* placeholder
+* Added class org.apache.commons.httpclient.methods.GetMethod     
+* NOT TESTED with specific test cases. Only blackbox file loading has been tested.    
 
 
