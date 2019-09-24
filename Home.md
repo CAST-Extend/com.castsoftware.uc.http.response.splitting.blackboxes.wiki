@@ -56,7 +56,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Servlet 4.0              | Interface javax.servlet.http.PushBuilder                         | not yet defined| 
 | Google HTTP Client Library   | Class com.google.api.client.http.HttpHeaders                 | not yet defined| 
 | JavaMail API             | Class javax.mail.internet.MimeMessage, method setSubject         | not yet defined| 
-
+| Microsoft.Net.Http       | See https://www.nuget.org/packages/Microsoft.Net.Http            | not yet defined| 
 
 
 
