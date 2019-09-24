@@ -34,12 +34,12 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 | Library name             | interface/class package name                                       |promoted in AIP since V.|
 | -------------------------|:------------------------------------------------------------------ |:---------------------- |
-| Servlet API              | javax.servlet.http.HttpServletResponse                              | not yet |
-| Servlet API              | javax.servlet.http.HttpServletResponseWrapper                       | not yet |
+| Servlet API              | javax.servlet.http.HttpServletResponse                              | 8.3.16 |
+| Servlet API              | javax.servlet.http.HttpServletResponseWrapper                       | 8.3.16 |
 | Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
-| .Net System.Web          | System.Web.HttpResponse                                             | not yet |
+| .Net System.Web          | System.Web.HttpResponse                                             | 8.3.16  |
 | Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                     | not yet | 
 
 
@@ -49,7 +49,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | -------------------------|:---------------------------------------------------------------- |:-------- |
 | Spring                   | wrappers of Http clients                                         | not yet defined|         
 | OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
-| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX                                    | not yet defined| 
+| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX (Java AND .NET)                    | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
 | Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
 | Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                      | not yet defined| 
@@ -115,7 +115,8 @@ As for any analysis, the following checks must be performed in order to ensure c
 <a name="expect"></a>
 # What results can you expect?
 
-Flaw search for QR "Avoid cross-site scripting DOM vulnerabilities" will be enabled for JEE applications using HTTP header manipulation methods. (as of AIP 8.3.11). For future version it could be that this QR will be splitted into several QRs, so in this case, this extension will target QR CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')
+Flaw search for QR "Avoid cross-site scripting DOM vulnerabilities" will be enabled for JEE applications using HTTP header manipulation methods. (as of AIP 8.3.15).     
+Starting with AIP 8.3.16, this metric_id has been renamed: `Avoid HTTP response splitting`, for CWE-113, with a basic set of targets.     
 
 <a name="rules"></a>
 ## List of quality rules
@@ -131,7 +132,8 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- methods other than addHeader, setHeader,... could be defined as collection       
+- methods other than addHeader, setHeader,... could be defined as collection     
+- test with 8.3.16 should be done ASAP, to check the compatibility (there is an override in definition, that could lead to some loading problem).       
 
 ## Release Notes
 
