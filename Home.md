@@ -47,7 +47,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 
 | Library name             | class package name                                               | status   |
 | -------------------------|:---------------------------------------------------------------- |:-------- |
-| Spring                   | wrappers of Http clients                                         | not yet defined|         
+| Spring                   | wrappers of Http clients inc. org.springframework.http.HttpHeaders (add, set)  | not yet defined|         
 | OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
 | OkHttp v3                | com.squareup.okhttp3.XXXXXXXX (Java AND .NET)                    | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
