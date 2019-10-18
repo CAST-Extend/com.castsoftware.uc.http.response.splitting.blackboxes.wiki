@@ -41,13 +41,18 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
 | .Net System.Web          | System.Web.HttpResponse                                             | 8.3.16  |
 | Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                     | not yet | 
-
+| Spring framework         | org.springframework.http.HttpHeaders                                | not yet | 
+| Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
+| System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpContentHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                                               | status   |
 | -------------------------|:---------------------------------------------------------------- |:-------- |
-| Spring                   | wrappers of Http clients inc. org.springframework.http.HttpHeaders (add, set)  | not yet defined|         
+| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|         
 | OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
 | OkHttp v3                | com.squareup.okhttp3.XXXXXXXX (Java AND .NET)                    | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
@@ -152,6 +157,9 @@ none
 
 ## Version 2.4.0 Release Notes
 * Added class org.apache.commons.httpclient.methods.GetMethod     
+* Added class org.springframework.http.HttpHeaders     
+* Added class org.springframework.web.socket.WebSocketHttpHeaders     
+* Added class System.Net.Http.Headers.HttpHeaders and 3 subclasses (HttpContentHeaders, HttpRequestHeaders, HttpResponseHeaders) for .NET    
 * NOT TESTED with specific test cases. Only blackbox file loading has been tested.    
 
 
