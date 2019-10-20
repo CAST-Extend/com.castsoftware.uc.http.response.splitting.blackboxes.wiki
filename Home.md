@@ -156,6 +156,16 @@ none
 ## Version 2.3.0 Release Notes
 * Added more classes implementing the various Apache HttpClient interfaces
 * TESTS TOBE onsite @ acme.mx
+* ==> TESTS KO on this release : blackbox file is not valid :        
+2019-10-20 10:23:09,629 INFO  CastIL.Blackboxes.BlackBoxHelper Validate Validating http_response_splitting_addon_2.3.0      
+2019-10-20 10:23:09,638 WARN  CastIL.Blackboxes.BlackBoxHelper Load Exception while loading blackbox:     
+System.ArgumentException: An item with the same key has already been added.     
+   at System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)     
+   at System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)      
+   at CastIL.Blackboxes.BlackBoxType.CompatibilityMode()     
+   at CastIL.Blackboxes.BlackBoxHelper.Load(Stream stream)     
+2019-10-20 10:23:09,641 WARN  CastIL.Blackboxes.BlackBoxHelper LoadBlackboxesRecursively Error while loading blackbox     
+
 
 ## Version 2.4.0 Release Notes
 * Added class org.apache.commons.httpclient.methods.GetMethod     
