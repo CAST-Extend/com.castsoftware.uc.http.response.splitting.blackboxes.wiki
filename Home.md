@@ -45,7 +45,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
 | System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
 | OkHttp                   | com.squareup.okhttp.XXXXXXXX                                        | not yet |   
-| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX                                       | not yet | 
+| OkHttp v3                | okhttp3.XXXXXXXX                                                    | not yet | 
 
 **Upside** (not yet implemented)
 
