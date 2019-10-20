@@ -44,28 +44,27 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Spring framework         | org.springframework.http.HttpHeaders                                | not yet | 
 | Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
 | System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
-| System.Net.Http          | System.Net.Http.Headers.HttpContentHeaders                          | not yet |
-| System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
-| System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
+| OkHttp                   | com.squareup.okhttp.XXXXXXXX                                        | not yet |   
+| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX                                       | not yet | 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                                               | status   |
 | -------------------------|:---------------------------------------------------------------- |:-------- |
-| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|         
-| OkHttp                   | com.squareup.okhttp.XXXXXXXX                                     | not yet defined|   
-| OkHttp v3                | com.squareup.okhttp3.XXXXXXXX (Java AND .NET)                    | not yet defined| 
+| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|          
+| OkHttp v3 .Net           | Square.OkHttp3.Headers+Builder.Add(System.String)...             | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
 | Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
 | Jetty :: Asynchronous HTTP Client| org.eclipse.jetty.jetty-client.XXXX                      | not yet defined| 
 | Servlet 4.0              | Interface javax.servlet.http.PushBuilder                         | not yet defined| 
 | Google HTTP Client Library   | Class com.google.api.client.http.HttpHeaders                 | not yet defined| 
 | JavaMail API             | Class javax.mail.internet.MimeMessage, method setSubject         | not yet defined| 
-| Microsoft.Net.Http       | See https://www.nuget.org/packages/Microsoft.Net.Http            | not yet defined| 
 | Akka Http                | akka.http.javadsl.model.HttpRequest (addHeader, addHeaders)      | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpRequestHeaders | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpResponseHeaders| not yet defined| 
-
+| System.Net.Http          | System.Net.Http.Headers.HttpContentHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
 
 and more to come as soon as reported by observation in the field as well as systematic researches
 
@@ -179,4 +178,7 @@ System.ArgumentException: An item with the same key has already been added.
 *  However, not all definitions documented in 1st table are present.    
 *  class org.springframework.http.HttpHeaders is OK      
 
-
+## Version 2.4.10 Release Notes
+* TESTED OK for loading.  
+* Added OkHttp and OkHttp v3
+*  However, not all definitions documented in 1st table are present.  
