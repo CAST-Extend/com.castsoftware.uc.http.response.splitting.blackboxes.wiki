@@ -172,6 +172,11 @@ System.ArgumentException: An item with the same key has already been added.
 * Added class org.springframework.http.HttpHeaders     
 * Added class org.springframework.web.socket.WebSocketHttpHeaders     
 * Added class System.Net.Http.Headers.HttpHeaders and 3 subclasses (HttpContentHeaders, HttpRequestHeaders, HttpResponseHeaders) for .NET    
-* NOT TESTED with specific test cases. Only blackbox file loading has been tested.    
+* As of 10-20 , TEST KO  : blackbox file loading KO.     
+
+## Version 2.4.7 Release Notes
+* TESTED OK for loading.    
+*  However, not all definitions documented in 1st table are present.    
+*  class org.springframework.http.HttpHeaders is OK      
 
 
