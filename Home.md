@@ -44,14 +44,16 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Spring framework         | org.springframework.http.HttpHeaders                                | not yet | 
 | Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
 | System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
-| OkHttp                   | com.squareup.okhttp.XXXXXXXX                                        | not yet |   
-| OkHttp v3                | okhttp3.XXXXXXXX                                                    | not yet | 
+| OkHttp                   | com.squareup.okhttp.Response                                        | not yet |   
+| OkHttp v3                | okhttp3.Headers$Builder                                             | not yet | 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                                               | status   |
 | -------------------------|:---------------------------------------------------------------- |:-------- |
-| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|          
+| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|  
+| OkHttp v3                | okhttp3.Request$Builder                                             | not yet defined| 
+| OkHttp v3                | okhttp3.Response$Builder                                            | not yet defined|         
 | OkHttp v3 .Net           | Square.OkHttp3.Headers+Builder.Add(System.String)...             | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
 | Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
