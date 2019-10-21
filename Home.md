@@ -40,20 +40,23 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
 | .Net System.Web          | System.Web.HttpResponse                                             | 8.3.16  |
+| System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpContentHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
+| System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
 | Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                     | not yet | 
 | Spring framework         | org.springframework.http.HttpHeaders                                | not yet | 
 | Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
-| System.Net.Http          | System.Net.Http.Headers.HttpHeaders                                 | not yet |
 | OkHttp                   | com.squareup.okhttp.Response                                        | not yet |   
 | OkHttp v3                | okhttp3.Headers$Builder                                             | not yet | 
+| OkHttp v3                | okhttp3.Request$Builder                                             | not yet | 
+| OkHttp v3                | okhttp3.Response$Builder                                            | not yet | 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                                               | status   |
 | -------------------------|:---------------------------------------------------------------- |:-------- |
-| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|  
-| OkHttp v3                | okhttp3.Request$Builder                                             | not yet defined| 
-| OkHttp v3                | okhttp3.Response$Builder                                            | not yet defined|         
+| Spring                   | wrappers of Http clients other than org.springframework.http.HttpHeaders  | not yet defined|          
 | OkHttp v3 .Net           | Square.OkHttp3.Headers+Builder.Add(System.String)...             | not yet defined| 
 | Apache commons-httpclient| classes other than GetMethod (defined in 2.4.0)                  | not yet defined| 
 | Apache HttpComponents AsyncClient| org.apache.httpcomponents.httpasyncclient.XXXX           | not yet defined| 
@@ -64,9 +67,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Akka Http                | akka.http.javadsl.model.HttpRequest (addHeader, addHeaders)      | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpRequestHeaders | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpResponseHeaders| not yet defined| 
-| System.Net.Http          | System.Net.Http.Headers.HttpContentHeaders                          | not yet |
-| System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
-| System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
+
 
 and more to come as soon as reported by observation in the field as well as systematic researches
 
@@ -184,3 +185,7 @@ System.ArgumentException: An item with the same key has already been added.
 * TESTED OK for loading.  
 * Added OkHttp and OkHttp v3
 *  However, not all definitions documented in 1st table are present.  
+
+## Version 2.4.12 Release Notes
+* TESTED OK for loading.    
+* Valid till 8.3.15 --> Updated plugin.nuspec to forbid download from 8.3.16 and onwards.    
