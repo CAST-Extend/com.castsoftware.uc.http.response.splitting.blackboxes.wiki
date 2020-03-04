@@ -23,7 +23,7 @@ This extension provides a blackbox file defining additional `header manipulation
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses Servlet API or HTTP client to add or reset HTTP Reponse header, or other libraries having similar methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting DOM vulnerabilities**.
+When your JEE application uses Servlet API or HTTP client to add or reset HTTP Reponse header, or other libraries having similar methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid HTTP response splitting** (formerly (AIP < 8.3.16) reported as part of **Avoid cross-site scripting DOM vulnerabilities**).   
 
 How can one notice such a configuration is required ?
 When a `header manipulation method` is listed in the SecurityAnalyzer.log after the message :    
@@ -124,8 +124,9 @@ As for any analysis, the following checks must be performed in order to ensure c
 <a name="expect"></a>
 # What results can you expect?
 
-Flaw search for QR "Avoid cross-site scripting DOM vulnerabilities" will be enabled for JEE applications using HTTP header manipulation methods. (as of AIP 8.3.15).     
-Starting with AIP 8.3.16, this metric_id has been renamed: `Avoid HTTP response splitting`, for CWE-113, with a basic set of targets.     
+Flaw search for QR **Avoid HTTP response splitting** (formerly (AIP < 8.3.16) reported as part of **Avoid cross-site scripting DOM vulnerabilities**) will be enabled for JEE applications using HTTP header manipulation methods. 
+
+Starting with AIP 8.3.16, this quality rule has been renamed `Avoid HTTP response splitting`, for CWE-113, with a basic set of targets (see table above, with last column mentionning which method has been promoted in Core AIP, and which one is not).
 
 <a name="rules"></a>
 ## List of quality rules
@@ -184,8 +185,8 @@ System.ArgumentException: An item with the same key has already been added.
 ## Version 2.4.10 Release Notes
 * TESTED OK for loading.  
 * Added OkHttp and OkHttp v3
-*  However, not all definitions documented in 1st table are present.  
+* However, not all definitions documented in 1st table are present.  
 
 ## Version 2.4.12 Release Notes
 * TESTED OK for loading.    
-* Valid till 8.3.15 --> Updated plugin.nuspec to forbid download from 8.3.16 and onwards.    
+* Valid till 8.3.15 --> Updated plugin.nuspec of com.castsoftware.uc.http.response.splitting.blackboxes to forbid download from 8.3.16 and onwards.    
