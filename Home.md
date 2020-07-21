@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
 
 <a name="introduction"></a>
 # Introduction 
@@ -145,6 +146,7 @@ none
 - methods other than addHeader, setHeader,... could be defined as collection     
 - test with 8.3.16 should be done ASAP, to check the compatibility (there is an override in definition, that could lead to some loading problem).       
 
+<a name="RNs"></a>
 ## Release Notes
 
 ## Version 2.1.0 Release Notes
