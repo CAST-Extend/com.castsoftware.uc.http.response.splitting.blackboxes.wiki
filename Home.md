@@ -68,7 +68,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Akka Http                | akka.http.javadsl.model.HttpRequest (addHeader, addHeaders)      | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpRequestHeaders | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpResponseHeaders| not yet defined| 
-
+| JAX-RS                   | javax.ws.rs.core.Response.ResponseBuilder (header, link,replaceAll,variant)| not yet defined| 
 
 and more to come as soon as reported by observation in the field as well as systematic researches
 
