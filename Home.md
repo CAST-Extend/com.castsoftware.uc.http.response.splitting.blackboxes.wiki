@@ -52,6 +52,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | OkHttp v3                | okhttp3.Headers$Builder                                             | not yet | 
 | OkHttp v3                | okhttp3.Request$Builder                                             | not yet | 
 | OkHttp v3                | okhttp3.Response$Builder                                            | not yet | 
+| RestSharp (.Net)         | RestSharp.IRestRequest, RestSharp.RestRequest                       | not yet | 
 
 **Upside** (not yet implemented)
 
@@ -69,7 +70,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpRequestHeaders | not yet defined| 
 | Reactive Extension (Rx) Adaptor for Netty| io.reactivex.netty.protocol.http.client.HttpResponseHeaders| not yet defined| 
 | JAX-RS                   | javax.ws.rs.core.Response.ResponseBuilder (header, link,replaceAll,variant)| not yet defined| 
-| RestSharp                | RestSharp.RestRequest                                             | not yet defined| 
+
 
 
 and more to come as soon as reported by observation in the field as well as systematic researches
@@ -194,3 +195,6 @@ System.ArgumentException: An item with the same key has already been added.
 ## Version 2.4.12 Release Notes
 * TESTED OK for loading.    
 * Valid till 8.3.15 --> Updated plugin.nuspec of com.castsoftware.uc.http.response.splitting.blackboxes to forbid download from 8.3.16 and onwards.    
+
+## Version 2.5.0 Release Notes
+* Added RestSharp (in 'new' extension only)
