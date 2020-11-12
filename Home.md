@@ -52,6 +52,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | OkHttp v3                | okhttp3.Headers$Builder                                             | not yet | 
 | OkHttp v3                | okhttp3.Request$Builder                                             | not yet | 
 | OkHttp v3                | okhttp3.Response$Builder                                            | not yet | 
+| OkHttp v3                | okhttp3.Request.Builder                                             | not yet | 
 | RestSharp (.Net)         | RestSharp.IRestRequest, RestSharp.RestRequest                       | not yet | 
 | kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                            | not yet |
 
@@ -202,3 +203,6 @@ System.ArgumentException: An item with the same key has already been added.
 
 ## Version 2.6.0 Release Notes
 * Added kevinsawicki/http-request 
+
+## Version 2.7.0 Release Notes
+* Added okhttp3.Request.Builder along with existing classes of okhttp3
