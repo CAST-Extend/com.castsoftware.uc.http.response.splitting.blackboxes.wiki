@@ -37,7 +37,7 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | -------------------------|:------------------------------------------------------------------ |:---------------------- |
 | Servlet API              | javax.servlet.http.HttpServletResponse                              | 8.3.16 |
 | Servlet API              | javax.servlet.http.HttpServletResponseWrapper                       | 8.3.16 |
-| Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing)              | not yet |
+| Apache HttpClient        | org.apache.http.HttpMessage (and classes implementing)              | 8.3.33 |
 | Apache HttpClient        | org.apache.http.HttpRequest (and classes implementing)              | not yet |
 | Apache HttpClient        | org.apache.http.HttpEntityEnclosingRequest (and class implementing) | not yet |
 | .Net System.Web          | System.Web.HttpResponse                                             | 8.3.16  |
@@ -46,14 +46,14 @@ When a `header manipulation method` is listed in the SecurityAnalyzer.log after 
 | System.Net.Http          | System.Net.Http.Headers.HttpRequestHeaders                          | not yet |
 | System.Net.Http          | System.Net.Http.Headers.HttpResponseHeaders                         | not yet | 
 | Apache commons-httpclient| org.apache.commons.httpclient.methods.GetMethod                     | not yet | 
-| Spring framework         | org.springframework.http.HttpHeaders                                | not yet | 
+| Spring framework         | org.springframework.http.HttpHeaders                                | 8.3.33 | 
 | Spring framework         | org.springframework.web.socket.WebSocketHttpHeaders                 | not yet | 
-| OkHttp                   | com.squareup.okhttp.Response                                        | not yet |   
-| OkHttp v3                | okhttp3.Headers$Builder                                             | not yet | 
-| OkHttp v3                | okhttp3.Request$Builder                                             | not yet | 
-| OkHttp v3                | okhttp3.Response$Builder                                            | not yet | 
-| OkHttp v3                | okhttp3.Request.Builder                                             | not yet | 
-| RestSharp (.Net)         | RestSharp.IRestRequest, RestSharp.RestRequest                       | not yet | 
+| OkHttp                   | com.squareup.okhttp.Response                                        | 8.3.33 |   
+| OkHttp v3                | okhttp3.Headers$Builder                                             | 8.3.33 | 
+| OkHttp v3                | okhttp3.Request$Builder                                             | 8.3.33 | 
+| OkHttp v3                | okhttp3.Response$Builder                                            | 8.3.33 | 
+| OkHttp v3                | okhttp3.Request.Builder                                             | 8.3.33 | 
+| RestSharp (.Net)         | RestSharp.IRestRequest, RestSharp.RestRequest                       | 8.3.33 | 
 | kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                            | not yet |
 
 **Upside** (not yet implemented)
